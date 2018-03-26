@@ -1,0 +1,1 @@
+https://travis-ci.org/rinzcoin-project/rinzcoin.svg?branch=master
